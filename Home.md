@@ -10,9 +10,6 @@ Road 101 is a post-apocalyptic survival game where players navigate through vari
   - [Game Actions](#game-actions)
   - [Inventory](#inventory)
   - [Logs](#logs)
-- [Development](#development)
-- [Contributing](#contributing)
-- [License](#license)
 
 ## Installation
 
@@ -44,8 +41,22 @@ To preview the production build, run:
 npm run preview
 ```
 
+## Game Mechanics
+### Player Actions
+- **Drive North**: Move to the next location.
+- **Consume Supply**: Use a supply item to restore health.
+- **Loot Supply**: Search the current location for supplies.
 
+### Game Actions
+- **Start Game**: Begin a new game session.
+- **End Game**: End the current game session.
 
+### Inventory
+- **Weapons**: Manage the weapons the player has collected.
+- **Supplies**: Manage the supplies the player has collected.
+
+### Logs
+The game maintains a log of events that occur during gameplay, such as moving to a new location, looting supplies, and consuming supplies.
 
 
 
